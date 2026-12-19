@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sasi Kumar Yadav | Full-Stack Developer</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#edf4f1;--card:white;--ink:#122e2b;--muted:#546964;--line:#dbe6e2;--accent:#096b59;--button:white}
+:root.dark{color-scheme:dark;--bg:#091816;--card:#142925;--ink:#f2fbf8;--muted:#b2c9c3;--line:#34504a;--accent:#78dfbd;--button:#0d3027}
+body{margin:0;padding:24px 14px;min-height:100vh;min-height:100svh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:16px system-ui,sans-serif;text-align:center}
+main{position:relative;width:min(100%,454px);background:var(--card);border-radius:26px;overflow:hidden;box-shadow:0 22px 60px #092f2620,0 2px 7px #092f260c}
+.cover{display:block;width:100%;height:158px}
+.dark .cover{filter:brightness(.67) hue-rotate(24deg)}
+button,a,span{display:inline-flex;align-items:center;justify-content:center;gap:9px}
+button,a{font:600 15px system-ui;color:inherit;text-decoration:none;background:none;border:none;cursor:pointer;min-height:46px;border-radius:12px}
+button:hover,a:hover{background:#799e9520}
+:focus-visible{outline:3px solid #df9024;outline-offset:2px}
+#theme{position:absolute;top:15px;right:15px;min-height:42px;width:42px;border-radius:50%;background:var(--card)}
+svg:not(.cover){width:20px;height:20px}
+.dark .moon,html:not(.dark) .sun{display:none}
+section{padding:0 clamp(16px,6vw,34px) 22px}
+.avatar{position:relative;margin:-53px auto 0;width:106px;height:106px;border-radius:50%;border:5px solid var(--card);background:#103f37;color:#e0fff3;font:bold 36px/96px system-ui;letter-spacing:-2px}
+h1{font-size:clamp(24px,6vw,31px);letter-spacing:-1.2px;margin:13px 0 4px}
+p{margin:0;color:var(--muted);font-size:17px}
+.skills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:24px 0 28px}
+span{border:1px solid var(--line);border-radius:30px;padding:8px 13px;font-size:14px;font-weight:550;gap:7px}
+.primary,#copy{width:100%;min-height:50px}
+.primary{background:var(--accent);color:var(--button)}
+.primary:hover{background:var(--accent);filter:brightness(1.12)}
+#copy{border:1px solid var(--line);margin-top:11px}
+footer{display:flex;justify-content:center;gap:18px;border-top:1px solid var(--line);padding-top:14px;margin-top:24px}
+footer a{padding:0 10px;font-size:14px}
+@media(max-width:410px){span{font-size:13px;padding:7px;gap:4px}.skills{gap:4px}.cover{height:134px}footer{gap:4px}}
+</style>
+</head>
+<body>
+<main>
+<svg class="cover" viewBox="0 0 454 158" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#92d7ce"/><stop offset=".7" stop-color="#fff1ca"/></linearGradient>
+<path id="fir" d="M0 0l-4 14 2-1-5 11 4-2-6 13 5-2-7 14h22L4 33l5 2-6-13 4 2-5-11 2 1Z"/>
+<g id="grove"><use href="#fir" transform="translate(0 14) scale(.7)"/><use href="#fir" x="10"/><use href="#fir" transform="translate(19 20) scale(.6)"/><use href="#fir" transform="translate(28 10) scale(.8)"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0H454V158H0Z"/>
+<circle cx="291" cy="61" r="30" fill="#fff9d9"/>
+<path fill="#91c9b9" d="M0 60L44 76 92 53 113 65 142 44 181 72 199 65 253 92 300 75 328 81 379 51 454 73V158H0"/>
+<path fill="#58aa9c" d="M0 50L57 73 79 69 141 97 184 86 238 104 321 85 358 65 399 79 454 51V158H0"/>
+<path fill="#25877e" d="M0 80Q86 80 171 122L287 114 355 92 454 73V158H0"/>
+<g fill="#105c55">
+<path d="M0 89Q98 108 200 158H0M454 85Q354 104 255 158H454"/>
+<use href="#grove" x="31" y="69"/><use href="#grove" x="64" y="79"/><use href="#grove" x="96" y="94"/><use href="#grove" x="329" y="94"/><use href="#grove" x="361" y="79"/><use href="#grove" x="393" y="66"/>
+</g>
+<g fill="#093f3b">
+<path d="M0 105L154 158H0M454 99L307 158H454"/>
+<use href="#grove" transform="translate(0 40) scale(1.8)"/><use href="#grove" x="54" y="93"/><use href="#grove" transform="translate(399 35) scale(1.9)"/><use href="#grove" x="369" y="89"/>
+</g>
+<path d="M176 34q6 0 9 5 2-5 9-6m7 15q4 0 6 3 2-4 7-4m-5-23q4 0 6 3 2-4 7-4" fill="none" stroke="#305e56" stroke-width="1.7" stroke-linecap="round"/>
+</svg>
+<button id="theme" aria-label="Dark mode" aria-pressed="false">
+<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true">
+<path class="moon" d="M21 14A9 9 0 0 1 10 3a8 8 0 0 0 11 11Z"/>
+<g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g></svg></button>
+<section>
+<div class="avatar" aria-hidden="true">SK</div>
+<h1>Sasi Kumar Yadav</h1>
+<p>Full-Stack Developer</p>
+<div class="skills">
+<span><svg viewBox="-12 -12 24 24" aria-hidden="true"><g stroke="#08aed6" stroke-width="1.4" fill="none"><ellipse id="orbit" rx="11" ry="4"/><use href="#orbit" transform="rotate(60)"/><use href="#orbit" transform="rotate(-60)"/></g><circle r="2" fill="#08aed6"/></svg>React</span>
+<span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#499b46" d="M12 0L23 6V18L12 24 1 18V6Z"/><text x="5" y="16" fill="white" font-size="11" font-weight="bold">JS</text></svg>Node.js</span>
+<span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#3776aa" d="M6 6V4Q6 1 12 1T18 4V9Q18 12 15 12H9Q5 12 5 17H4Q1 17 1 12T4 7H12V6Z"/><path fill="#ffce40" transform="rotate(180 12 12)" d="M6 6V4Q6 1 12 1T18 4V9Q18 12 15 12H9Q5 12 5 17H4Q1 17 1 12T4 7H12V6Z"/><g fill="white"><circle cx="9" cy="4" r="1"/><circle cx="15" cy="20" r="1"/></g></svg>Python</span>
+</div>
+<a class="primary" href="https://sasi-port-folio.vercel.app">View portfolio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19L18 6M6 6H18V18"/></svg></a>
+<button id="copy"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4Q15 2 13 2H4Q2 2 2 4V13Q2 15 4 15H5"/></svg><strong role="status">Copy email</strong></button>
+<footer>
+<a href="https://github.com/KmSasikumar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0a12 12 0 0 0-4 23.3v-3c-3 .7-3.6-1.4-3.6-1.4-.6-1.5-1.6-1.9-1.6-1.9-1-.8.1-.8.1-.8 1.3.1 2 1.4 2 1.4 1.1 1.8 2.7 1.3 3.2 1 .1-.7.4-1.2.8-1.5-3-.3-5.5-1.4-5.5-6A5 5 0 0 1 5 7.6c-.2-.4-.6-1.8.1-3.5 0 0 1-.3 3.7 1.4a13 13 0 0 1 6.4 0c2.7-1.7 3.7-1.4 3.7-1.4.7 1.7.3 3.1.1 3.5a5 5 0 0 1 1.6 3.5c0 4.6-2.5 5.7-5.5 6 .5.4.9 1.1.9 2.3v3.9A12 12 0 0 0 12 0"/></svg>GitHub</a>
+<a href="https://www.linkedin.com/in/sasi-kumar-yadav-kommamanisrk/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="3" fill="currentColor"/><path fill="var(--card)" d="M4 9H7V20H4ZM10 9H13V10.5Q14 8 17 9Q20 9 20 14V20H17V14Q17 10 14 12Q13 12 13 15V20H10Z"/><circle cx="5.5" cy="5.5" r="2" fill="var(--card)"/></svg>LinkedIn</a>
+</footer>
+</section>
+</main>
+<script>
+const theme = document.querySelector('#theme');
+function setDark(enabled) {
+  document.documentElement.classList.toggle('dark', enabled);
+  theme.setAttribute('aria-pressed', String(enabled));
+}
+let dark = matchMedia('(prefers-color-scheme: dark)').matches;
+try {
+  const saved = localStorage.getItem('sasi-theme');
+  if (saved) dark = saved === 'dark';
+} catch {} // Local files may have restricted storage.
+setDark(dark);
+theme.onclick = () => {
+  dark = !dark;
+  setDark(dark);
+  try { localStorage.setItem('sasi-theme', dark ? 'dark' : 'light'); } catch {}
+};
+
+const email = 'kommamani012@gmail.com';
+const copy = document.querySelector('#copy');
+const label = copy.querySelector('strong');
+let reset;
+copy.onclick = async () => {
+  clearTimeout(reset);
+  try {
+    await navigator.clipboard.writeText(email);
+  } catch {
+    const field = document.createElement('textarea');
+    field.value = email;
+    field.style.cssText = 'position:fixed;left:-9999px;top:0';
+    document.body.append(field);
+    field.select();
+    let copied = false;
+    try { copied = document.execCommand('copy'); } catch {}
+    field.remove();
+    copy.focus();
+    if (!copied) {
+      label.textContent = 'Copy email';
+      window.prompt('Copy this email address manually', email);
+      return;
+    }
+  }
+  label.textContent = 'Email copied!';
+  reset = setTimeout(() => { label.textContent = 'Copy email'; }, 2200);
+};
+</script>
+</body>
+</html>
